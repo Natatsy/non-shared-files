@@ -1,0 +1,11 @@
+This application requires the following secret:
+
+API_KEY
+
+Create a .env file in the project root and add:
+API_KEY=your_secret_here
+
+Why does the file start with a “.”?
+Files starting with . are hidden by default on most systems.
+.env files are meant for local secrets only.
+They are excluded from GitHub using .gitignore.
